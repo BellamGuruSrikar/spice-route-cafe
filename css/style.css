@@ -275,3 +275,19 @@ button {
 button:hover {
   background-color: var(--brand);
 }
+
+/* 17. Night mode: turns on by itself when the phone is in dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* TODO 1: new night values for --brand, --accent, --cream and --ink (see the night colours) */
+    --brand: #8FD3B6;
+    --accent: #F2A766;
+    --cream: #1A1714;
+    --ink: #F2E8DC;
+  }
+
+  header,
+  th {
+    background-color: #12372A;
+  }
+}
