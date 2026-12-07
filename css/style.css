@@ -174,7 +174,7 @@ td:last-child {
 /* level 5 */
 /* 15. Photo gallery */
 .gallery {
-    display: grid;
+  display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
 }
